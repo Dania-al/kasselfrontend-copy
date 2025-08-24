@@ -1,0 +1,105 @@
+{
+  "title": "Master English with EIPT",
+  "subtitle":"Smart Education & Personalized Training",
+  "description": "EIPT (Educational Intelligence & Personal Training) is the first AI-powered English learning platform in the Middle East. Using Smart Education and Personalized Training, we help learners achieve fluency faster than ever.",
+ "Show Plan":"Show Plan",
+
+
+ "Why Choose EIPT?":"Why Choose",
+  "features": [
+    {
+      "title": "AI-Powered Learning",
+      "text": "Our advanced Educational Intelligence technology adapts lessons to your learning style."
+    },
+    {
+      "title": "Personalized Training Plans",
+      "text": "Every learner gets a customized roadmap to success."
+    },
+    {
+      "title": "Active Learning Method",
+      "text": "Practice speaking, listening, and writing through interactive sessions."
+    },
+    {
+      "title": "Real-Time Pronunciation Feedback",
+      "text": "Correct your mistakes instantly."
+    },
+    {
+      "title": "Middle East’s First AI English Learning Platform",
+      "text": "Designed for learners across the Arab world."
+    }
+  ],
+"placment test":"Assess Your English Proficiency",
+"btn placment test":"Take the Placement Test",
+  
+  "How EIPT Works":"How Works",
+  "Works Features":[{
+    "title":"Assessment & AI Analysis",
+    "text":"Our system evaluates your current English level."
+  },
+  {
+    "title":"Personalized Learning Path ",
+    "text":"Tailored lessons to target your weak points."
+  },
+  {
+    "title":"Interactive AI Conversations ",
+    "text":"Speak with an AI tutor 24/7."
+  },
+  {
+    "title":"Progress Tracking",
+    "text":" Monitor your improvements weekly."
+  }
+],
+"buildPath":[{
+  "title":"Learn",
+  "text":"Build your English step by step through clear, guided grammar and vocabulary practice."
+},
+{
+  "title":"Practice",
+  "text":"Talk to Learna AI, improve your pronunciation and listening skills with real conversation exercises."
+},
+{
+  "title":"Improve",
+  "text":"Get instant feedback, track your progress, and unlock new skills faster with personalized exercises."
+}
+],
+
+
+"Benefits of Learning with":"Benefits of Learning with ",
+"Benefits Features":[{
+  "title":"Speak English confidently in real-life situations."
+},
+{
+  "title":"Save time with focused, effective lessons."
+},
+{
+  "title":"Enjoy a flexible learning schedule from anywhere."
+},
+{
+  "title":"Learn faster with AI-driven recommendations."
+}],
+
+
+
+"faq":"FAQ",
+"questions":[{
+  "ques":"What is EIPT?",
+  "ans":" EIPT stands for Educational Intelligence & Personal Training. It’s an AI-powered English learning platform that offers personalized lessons, active learning, and real-time feedback to help you learn faster and more effectively."
+},
+{
+  "ques":"How is EIPT different from traditional English courses?",
+  "ans":"Unlike traditional methods, EIPT uses Artificial Intelligence to adapt lessons to your unique learning style, giving you a tailored experience and faster results."
+},
+{
+  "ques":"Can I learn at my own pace?",
+  "ans":"Yes! EIPT offers flexible learning schedules so you can study anytime, anywhere."
+},
+{
+  "ques":"Do I need prior English knowledge to start?",
+  "ans":"Not at all. EIPT is designed for beginners and advanced learners alike. Our AI will place you in the right level based on an initial assessment."
+},
+{
+  "ques":"Is EIPT available in the Middle East only?",
+  "ans":"While we are based in the Middle East, EIPT is available to learners worldwide through our online platform."
+}]
+
+}

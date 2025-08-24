@@ -1,0 +1,72 @@
+/* RIGHT SIDE */
+.prewiev-plan {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background-color: var(--blue-white-color);
+}
+.cont_price {
+  padding: 20px;
+  border-radius: 0 0 15px 15px; /* Rounded bottom only */
+  border: solid 1px var(--gray-color);
+  margin-bottom: 5px;
+}
+.cont_price.active_plan{
+  background-color: var(--mint-color);
+}
+.most_popular {
+  background-color: var(--main-color);
+  border-radius: 15px 15px 0 0;
+  padding: 5px;
+  color: var(--white-color);
+  text-align: center;
+  margin: 0;
+}
+/* LEFT SIDE */
+.list_of_plan{
+    margin-bottom: 25px;
+    list-style-type: square ;
+    color: var(--main-color);
+margin-top: 20px;
+}
+.icons_plans{
+    background-color: var(--white-color);
+    border-radius: 10px;
+    padding: 10px;
+
+    
+}
+.pro_box {
+  background-color: var(--main-color);
+  border-radius: 10px 10px 0 0;
+  padding: 5px 0;
+  width: 70px;
+}
+
+.plan_status_list {
+  list-style: none;
+  margin-left: auto;
+  width: 70px;
+
+display: grid;
+place-items: center;}
+.list_pro{
+      margin-bottom: 45px;
+margin-top: 8px;
+
+}
+
+@media screen and (max-width:768px) {
+  .list_of_plan > div > div > p{
+    /* font-size: 10px; */
+    display: none;
+  }
+  .list_pro{
+    margin-top: 0;
+  }
+  .prewiev-plan{
+    height: auto;
+  }
+}

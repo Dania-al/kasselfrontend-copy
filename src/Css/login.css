@@ -1,0 +1,213 @@
+.login-page {
+  line-height: 1;
+}
+
+.login-page {
+  min-width: 100%;
+  min-height: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.prewiev-hero {
+  width: 50vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--mint-color);
+}
+
+.prewiev-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.form-hero {
+  width: 50vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 1.5rem;
+  gap: 2rem;
+}
+
+.form-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.logo {
+  width: 7rem;
+  height: 7rem;
+  padding: 1.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--blue-white-color);
+  box-shadow: 0px 0px 20px var(--blue-white-color);
+}
+
+.login-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--navy-blue-color);
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 400px;
+  max-width: 90%;
+}
+
+.input-hero {
+  width: 100%;
+  height: 40px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+/* .react-international-phone-input-container{
+
+ width: 100% !important;
+} */
+.react-international-phone-input-container .react-international-phone-input{
+  width: 100%;
+}
+.react-international-phone-country-selector-dropdown{
+    z-index: 3 !important;
+}
+.phone_input{
+ width: 100% !important;
+  height: 40px;
+  /* position: relative; */
+  /* display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px; */
+}
+.input-hero input {
+  width: 100%;
+  height: 100%;
+  display: block;
+  top: 0;
+  left: 0;
+  position: absolute;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--color);
+  border-radius: 0.5rem;
+  border: 0.125rem solid var(--gray-color);
+  padding: 0.5rem 3rem 0.5rem 1rem;
+  transition: all 0.25s ease 0s;
+}
+
+.input-hero input:focus {
+  border-color: var(--blue-50);
+  outline: 0;
+}
+
+.input-name {
+  left: 1rem;
+  right: 1rem;
+  position: relative;
+  display: block;
+  z-index: 2;
+  transition: all 0.25s ease 0s;
+  top: 0;
+  color: var(--color-smooth);
+}
+
+
+.input-hero input:focus + .input-name {
+  top: -1.80rem;
+  color: var(--blue);
+}
+
+.input-hero input:valid + .input-name {
+  top: -1.25rem;
+}
+
+.input-icon {
+  position: relative;
+  /* right: 0.5rem; */
+  padding: 0 5px 0 5px;
+  z-index: 2;
+  color: var(--color-smooth);
+  transition: all 0.25s ease 0s;
+}
+
+.password-input {
+  margin-bottom: 1.25rem;
+}
+
+.recovery-password {
+  position: absolute;
+  bottom: -1.15rem;
+  right: 0;
+  color: var(--main-color);
+}
+
+.submit-btn {
+  width: 100%;
+  height: 40px;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--white-color);
+  border-radius: 0.5rem;
+  transition: all 0.25s ease 0s;
+  box-shadow: inset 1px 1px 3px var(--blue-white-color);
+  background: var(--main-color);
+  border: 1px solid var(--blue-50);
+  cursor: pointer;
+  box-shadow: 0px 4px 4px var(--gray-color);
+  transition: all 0.25s ease 0s;
+  margin-top: 25px;
+}
+
+.submit-btn:hover {
+  background: var(--green-color);
+color: var(--white-color);
+
+}
+
+.form-bottom {
+  position: fixed;
+  bottom: 1rem;
+  color: var(--color-smooth);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.error_message {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+.success_message{
+   color: green;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+@media screen and (max-width: 768px) {
+  .prewiev-hero {
+    display: none;
+  }
+  .form-hero {
+    width: 100vw;
+  }
+}

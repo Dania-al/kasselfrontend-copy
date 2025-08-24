@@ -1,0 +1,115 @@
+.main_cont_home {
+  background: linear-gradient(360deg, #d7f1df, #fff);
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mainHome_img {
+  width: 100%;
+  max-width: 800px;
+  height: 60vh;
+  border-radius: 40px;
+  box-shadow: 16px 16px 4px 0px var(--shadow-blue);
+  object-fit: cover;
+  /* transition:ease-in-out 3s  */
+  transition: transform 0.6s ease-in-out;
+}
+.mainHome_img:hover {
+  transform: scale(1.05);
+}
+
+.maintext_home {
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: bold;
+  line-height: 1.5;
+  color: var(--dark-blue);
+}
+
+.text_home {
+  font-size: clamp(14px, 2vw, 16px);
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--gray-color);
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.text_diffrent_color {
+  color: var(--main-color);
+}
+
+.feedback_home_img {
+  height: 65vh;
+  width: 100%;
+  border-radius: 25px;
+  border: solid 1px var(--main-color);
+}
+.cont_test {
+  margin-top: 55px;
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+.placment_test_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.text_test {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.7);
+}
+.btn_over_img {
+  position: absolute;
+  top: 65%; 
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  margin-top: 15px;
+}
+/* Frequently Asked Questions */
+
+.faq {
+  padding: 40px;
+}
+
+details {
+  background-color: var(--mint-color);
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 20px 30px;
+  margin-block: 30px;
+}
+
+summary {
+  margin-inline-start: 1rem;
+  list-style-position: outside;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 768px) {
+  .maintext_home,
+  .text_home {
+    /* font-size: 24px; */
+    line-height: 1.6;
+    margin-bottom: 5px;
+    text-align: center;
+  }
+  .mainHome_img {
+    height: 30vh;
+  }
+  .feedback_home_img {
+    height: 35vh;
+    margin-bottom: 35px;
+  }
+}

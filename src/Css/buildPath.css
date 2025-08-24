@@ -1,0 +1,88 @@
+.build_path {
+  height: 40vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical centering */
+  align-items: center; /* horizontal centering */
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.slider_section_wrapper {
+  position: relative; 
+}
+.build_path_cards_wrapper {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  z-index: 10;
+  flex-wrap: wrap;
+  padding: 0 15px;
+
+}
+
+.build_path_card {
+  padding: 26px 16px 16px 16px;
+  border-radius: 15px;
+  border: solid 1px rgb(208, 203, 203);
+  cursor: pointer;
+  width: 100%;
+  max-width: 350px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  
+  .icon {
+    z-index: 2;
+    position: relative;
+    display: table;
+    padding: 8px;
+    background-color: var(--mint-color);
+    border-radius: 8px;
+  }
+
+  .title_card_build_path {
+    z-index: 2;
+    position: relative;
+    margin: 12px 0 4px 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+  }
+}
+.build_path_card:hover{
+  background-color: var(--mint-color);
+}
+.cont_build_img{
+  height: 100%;
+  max-width: 60vh;
+  width: 100%;
+}
+.build_img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.daily_progress_img{
+height: 500px;
+width: 100%;
+}
+@media screen and (max-width:1209px) {
+
+.build_path_cards_wrapper {
+ position: static;
+    transform: none;
+    margin: 0 auto;
+
+}
+.daily_progress_img{
+height: 250px;
+width: 100%;
+}
+}

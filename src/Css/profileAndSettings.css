@@ -1,0 +1,32 @@
+/* PROFILE */
+.cont_user_info {
+  border: 1px solid var(--gray-color);
+  margin-top: 40px;
+  width: 50%;
+  border-radius: 15px;
+  padding: 25px;
+}
+@media screen and (max-width: 768px) {
+  .cont_user_info {
+    width: 100%;
+  }
+  .cont_user_info h5 {
+    font-size: 15px;
+  }
+  .cont_user_info span {
+    font-size: 13px;
+  }
+}
+/* SETTINGS */
+.custom_tabs .nav-link {
+  color: #999898;
+  font-weight: 700;
+}
+.detials_account_setting {
+  display: flex;
+  align-items: center;
+  background-color: #f3f4f4;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 15px;
+}
